@@ -53,6 +53,7 @@ interface SiteContent {
     aboutProject: string;
     readReport: string;
     visitSite: string;
+    watchVideo: string;
     viewSource: string;
     keyVisual: string;
   };
@@ -94,12 +95,12 @@ const english: SiteContent = {
     eyebrow: "About",
     heading: "A hybrid builder for software, analytics, and creative problem solving.",
     paragraphs: [
-      "My work connects full stack engineering with data science. I have developed production-ready systems for construction operations, laboratory workflows, SaaS laundry management, and trading journals with AI-driven analysis.",
+      "My work connects full stack engineering with data science. I have built production systems for a multi-tenant ERP/POS/ESS SaaS platform, construction operations, laboratory workflows, an online exam platform, an AI content platform, SaaS laundry management, and a trading journal with AI-driven analysis.",
       "On the data side, I work with machine learning, computer vision, predictive analytics, recommendation systems, and dashboarding. I enjoy turning raw information into products that are practical, clear, and ready for users.",
     ],
     stats: [
       { value: "3.87", label: "GPA / 4.00" },
-      { value: "14", label: "Real Projects" },
+      { value: "18", label: "Real Projects" },
       { value: "45%", label: "Engagement Growth" },
       { value: "2", label: "Languages" },
     ],
@@ -133,9 +134,19 @@ const english: SiteContent = {
     heading: "Career, education, and organization highlights.",
     entries: [
       {
+        role: "Full Stack Developer & System Analyst Intern",
+        company: "PT. Zyscor Teknologi Digital",
+        date: "Sep 2026 - Present",
+        description: [
+          "Redesigned the multi-tenant onboarding flow of a SaaS ERP/POS/ESS platform and optimized initial data loading, shortening setup time and reducing user complaints across 4 client businesses, including SMEs.",
+          "Led a 3-person team as project manager for the Construction industry template, resolving flow and logic issues across ERP, POS, and ESS modules.",
+          "Strengthened account security with stricter passwords, encryption of sensitive data, MFA, and email/phone verification for recovery.",
+        ],
+      },
+      {
         role: "Data Scientist Participant",
         company: "Coding Camp 2026 - Dicoding & DBS Foundation",
-        date: "Feb 2026 - Jul 2026",
+        date: "Feb 2026 - Jun 2026",
         description: [
           "Completed an intensive Data Scientist learning path covering Python programming, machine learning, and data visualization.",
           "Built capstone project 'Jivara': a health-tech application for food detection and medication adherence tracking using CV and AI.",
@@ -144,12 +155,12 @@ const english: SiteContent = {
       },
       {
         role: "Full Stack Developer",
-        company: "CV. GASNI ADITAMA KONSTRUKSI",
-        date: "June 2025 - May 2026",
+        company: "PT. Gasni Aditama",
+        date: "Jul 2025 - Sep 2026",
         description: [
-          "Developed and enhanced features for an in-house construction management system to support daily operations.",
-          "Maintained system performance and managed structured data input to ensure database accuracy.",
-          "Built and integrated new modules using PHP (CI3), MySQL, and REST API based on evolving business needs.",
+          "Built and integrated new modules (PHP/CodeIgniter 3, MySQL, REST API) for an in-house construction management system used across 15 active projects by 12 field staff.",
+          "Mapped the owner's SOPs into scheduling, attendance, field reporting, and a live client portal, replacing WhatsApp and paper-based coordination.",
+          "Added a pause-and-resync mechanism so project schedules shift correctly across the 14-day Lebaran break.",
         ],
       },
       {
@@ -160,6 +171,14 @@ const english: SiteContent = {
           "Delivered presentations on blockchain fundamentals and cryptocurrency ecosystems.",
           "Educated participants about opportunities and risks in the blockchain industry.",
           "Shared insights on Web3 trends, crypto adoption, and digital assets.",
+        ],
+      },
+      {
+        role: "Speaker",
+        company: "RAKERCAB",
+        date: "2026",
+        description: [
+          "Delivered a session on crypto investment to around 100 participants.",
         ],
       },
       {
@@ -183,7 +202,7 @@ const english: SiteContent = {
       {
         role: "Data Science Division Member",
         company: "AMCC (Amikom Computer Club)",
-        date: "Dec 2023 - Jul 2024",
+        date: "Nov 2023 - Jul 2025",
         description: [
           "Actively contributed to data science discussions, knowledge sharing, and internal workshops.",
           "Collaborated with fellow members on data-related projects and technical problem-solving sessions.",
@@ -193,7 +212,7 @@ const english: SiteContent = {
       {
         role: "Junior Graphic Designer",
         company: "KBMDG STUDIO",
-        date: "Jan 2022 - Jun 2022",
+        date: "Jan 2022 - May 2022",
         description: [
           "Led the development of various design projects by collaborating with creative team members.",
           "Conceptualized and delivered 20+ distinct design projects with 100% client satisfaction rate.",
@@ -207,6 +226,7 @@ const english: SiteContent = {
     aboutProject: "About the Project",
     readReport: "Read Full Report (PDF)",
     visitSite: "Visit Live Site",
+    watchVideo: "Watch Demo Video",
     viewSource: "View Source Code",
     keyVisual: "key visualisation",
   },
@@ -255,12 +275,12 @@ const indonesian: SiteContent = {
     eyebrow: "Tentang",
     heading: "Perpaduan antara rekayasa perangkat lunak, analitik, dan pemecahan masalah kreatif.",
     paragraphs: [
-      "Pekerjaan saya menghubungkan full stack engineering dengan data science. Saya sudah membangun sistem siap produksi untuk operasional konstruksi, alur kerja laboratorium, manajemen laundry berbasis SaaS, dan jurnal trading dengan analisis berbasis AI.",
+      "Pekerjaan saya menghubungkan full stack engineering dengan data science. Saya sudah membangun sistem produksi untuk platform SaaS ERP/POS/ESS multi-tenant, operasional konstruksi, alur kerja laboratorium, platform ujian online, platform konten berbasis AI, manajemen laundry berbasis SaaS, dan jurnal trading dengan analisis berbasis AI.",
       "Di sisi data, saya bekerja dengan machine learning, computer vision, analitik prediktif, sistem rekomendasi, dan dasbor. Saya menikmati proses mengubah data mentah menjadi produk yang praktis, jelas, dan siap dipakai pengguna.",
     ],
     stats: [
       { value: "3.87", label: "IPK / 4.00" },
-      { value: "14", label: "Proyek Nyata" },
+      { value: "18", label: "Proyek Nyata" },
       { value: "45%", label: "Pertumbuhan Engagement" },
       { value: "2", label: "Bahasa" },
     ],
@@ -294,9 +314,19 @@ const indonesian: SiteContent = {
     heading: "Sorotan karier, pendidikan, dan organisasi.",
     entries: [
       {
+        role: "Full Stack Developer & System Analyst Intern",
+        company: "PT. Zyscor Teknologi Digital",
+        date: "Sep 2026 - Sekarang",
+        description: [
+          "Merancang ulang alur onboarding multi-tenant platform SaaS ERP/POS/ESS dan mengoptimalkan pemuatan data awal, mempersingkat waktu setup dan mengurangi keluhan pengguna di 4 bisnis klien, termasuk UMKM.",
+          "Memimpin tim 3 orang sebagai project manager template industri Konstruksi, menuntaskan masalah alur dan logika di modul ERP, POS, dan ESS.",
+          "Memperkuat keamanan akun dengan aturan kata sandi lebih ketat, enkripsi data sensitif, MFA, serta verifikasi email/telepon untuk pemulihan.",
+        ],
+      },
+      {
         role: "Peserta Data Scientist",
         company: "Coding Camp 2026 - Dicoding & DBS Foundation",
-        date: "Feb 2026 - Jul 2026",
+        date: "Feb 2026 - Jun 2026",
         description: [
           "Menyelesaikan learning path Data Scientist intensif yang mencakup pemrograman Python, machine learning, dan visualisasi data.",
           "Membangun proyek capstone 'Jivara': aplikasi health-tech untuk deteksi makanan dan pemantauan kepatuhan minum obat memakai computer vision dan AI.",
@@ -305,12 +335,12 @@ const indonesian: SiteContent = {
       },
       {
         role: "Full Stack Developer",
-        company: "CV. GASNI ADITAMA KONSTRUKSI",
-        date: "Juni 2025 - Mei 2026",
+        company: "PT. Gasni Aditama",
+        date: "Jul 2025 - Sep 2026",
         description: [
-          "Mengembangkan dan menyempurnakan fitur sistem manajemen konstruksi internal untuk mendukung operasional harian.",
-          "Menjaga performa sistem dan mengelola input data terstruktur agar basis data tetap akurat.",
-          "Membangun dan mengintegrasikan modul baru dengan PHP (CI3), MySQL, dan REST API sesuai kebutuhan bisnis yang berkembang.",
+          "Membangun dan mengintegrasikan modul baru (PHP/CodeIgniter 3, MySQL, REST API) untuk sistem manajemen konstruksi internal yang dipakai di 15 proyek aktif oleh 12 staf lapangan.",
+          "Memetakan SOP pemilik perusahaan menjadi penjadwalan, absensi, laporan lapangan, dan portal klien real-time, menggantikan koordinasi lewat WhatsApp dan kertas.",
+          "Menambahkan mekanisme jeda dan sinkron ulang agar jadwal proyek bergeser dengan benar saat libur Lebaran 14 hari.",
         ],
       },
       {
@@ -321,6 +351,14 @@ const indonesian: SiteContent = {
           "Membawakan materi tentang dasar blockchain dan ekosistem cryptocurrency.",
           "Mengedukasi peserta mengenai peluang dan risiko di industri blockchain.",
           "Berbagi wawasan tentang tren Web3, adopsi kripto, dan aset digital.",
+        ],
+      },
+      {
+        role: "Pembicara",
+        company: "RAKERCAB",
+        date: "2026",
+        description: [
+          "Membawakan sesi tentang investasi kripto untuk sekitar 100 peserta.",
         ],
       },
       {
@@ -344,7 +382,7 @@ const indonesian: SiteContent = {
       {
         role: "Anggota Divisi Data Science",
         company: "AMCC (Amikom Computer Club)",
-        date: "Des 2023 - Jul 2024",
+        date: "Nov 2023 - Jul 2025",
         description: [
           "Aktif dalam diskusi data science, berbagi pengetahuan, dan workshop internal.",
           "Berkolaborasi dengan sesama anggota pada proyek berbasis data dan sesi pemecahan masalah teknis.",
@@ -354,7 +392,7 @@ const indonesian: SiteContent = {
       {
         role: "Junior Graphic Designer",
         company: "KBMDG STUDIO",
-        date: "Jan 2022 - Jun 2022",
+        date: "Jan 2022 - Mei 2022",
         description: [
           "Memimpin pengerjaan berbagai proyek desain bersama anggota tim kreatif.",
           "Merancang dan menyelesaikan 20+ proyek desain berbeda dengan tingkat kepuasan klien 100%.",
@@ -368,6 +406,7 @@ const indonesian: SiteContent = {
     aboutProject: "Tentang Proyek Ini",
     readReport: "Baca Laporan Lengkap (PDF)",
     visitSite: "Kunjungi Situs",
+    watchVideo: "Tonton Video Demo",
     viewSource: "Lihat Kode Sumber",
     keyVisual: "visualisasi utama",
   },

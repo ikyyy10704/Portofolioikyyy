@@ -575,12 +575,4 @@ export const otherTranslations: Record<string, ProjectTranslation> = {
       "Platform SaaS multi-tenant yang dibangun untuk menyederhanakan operasional harian pemilik usaha laundry kecil. Fitur utamanya mencakup pencatatan keuangan yang menyeluruh, pemantauan stok secara real-time, integrasi pembayaran QRIS otomatis, dan rekomendasi bisnis berbasis AI untuk mengoptimalkan aliran pendapatan.",
   },
 
-  "construction-management-system": {
-    title: "Sistem Manajemen Konstruksi",
-    category: "Full Stack",
-    description:
-      "Mengembangkan dan memasang sistem manajemen konstruksi internal untuk pemantauan proyek, pelaporan operasional, pengelolaan sumber daya, dan alur kerja bisnis internal.",
-    longDescription:
-      "Dikembangkan untuk CV Gasni Aditama Konstruksi, sistem manajemen konstruksi komprehensif ini menjawab beberapa persoalan operasional bisnis sekaligus. Platformnya memusatkan pemantauan proyek, pengelolaan sumber daya, dan pelaporan, menggantikan proses manual yang sebelumnya terpencar. Sistem ini berhasil dipasang ke produksi dan aktif dipakai oleh para pemangku kepentingan perusahaan.",
-  },
 };

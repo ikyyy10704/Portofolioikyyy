@@ -56,6 +56,8 @@ export interface Project {
   coverImage?: string;
   githubUrl?: string;
   demoUrl?: string;
+  /** Link to a recorded walkthrough (e.g. Google Drive) when the system itself is private. */
+  videoUrl?: string;
   caseStudy?: CaseStudy;
 }
 
@@ -2438,6 +2440,470 @@ export const projects: Project[] = [
     },
   },
   {
+    slug: "zyscor-saas-erp-pos-ess",
+    title: "Zyscor SaaS Platform: ERP, POS & ESS for SMEs",
+    category: "Full Stack · Work Project",
+    group: "fullstack",
+    description: "Redesigned the onboarding flow and fixed the Construction template of a multi-tenant SaaS platform (ERP, POS, ESS) used by 4 client businesses, including SMEs, while leading a 3-person team.",
+    tags: ["React", "TypeScript", "Supabase", "Tailwind CSS", "Multi-tenant SaaS"],
+    longDescription:
+      "Zyscor is a multi-tenant SaaS platform from PT. Zyscor Teknologi Digital that gives small and medium businesses one place for ERP, point of sale and employee self service. I joined in September 2026 as Full Stack Developer and System Analyst, and also act as project manager for the Construction industry template. My work covers the core onboarding flow, the Construction template across all three modules, and the account security layer.",
+    coverImage: "/Image/projects/zyscor-saas/02_dashboard.png",
+    demoUrl: "https://www.zyscor.com/",
+    caseStudy: {
+      context:
+        "PT. Zyscor Teknologi Digital · Sep 2026 - Present · Role: Full Stack Developer, System Analyst & Project Manager (Construction template).",
+      problemHeading: "The Problem",
+      problem: [
+        "New users got stuck before they ever reached the product. The first-run flow did not follow how a business actually sets itself up, so people created incomplete companies, picked the wrong template, or abandoned setup halfway through, and the support load landed on the team.",
+        "The Construction industry template had flow and logic issues that crossed module boundaries: a problem in ERP showed up again in POS or ESS, so fixing one screen at a time never closed it.",
+        "As more businesses came on board, initial data loading became slow and account security needed to grow up from basic passwords to something a business owner would trust with company data.",
+      ],
+      highlights: [
+        { label: "Client Businesses", value: "4" },
+        { label: "Team Led", value: "3" },
+        { label: "Modules", value: "ERP · POS · ESS" },
+        { label: "Since", value: "Sep 2026" },
+      ],
+      sections: [
+        {
+          id: "onboarding",
+          heading: "Onboarding Redesign",
+          navLabel: "Onboarding",
+          body:
+            "The core flow was rebuilt to match the order in which a business actually sets itself up, so every later screen can assume the data it needs already exists.",
+          bullets: [
+            "New flow: sign in, select or create a company, choose a business template, then fill in the company data. Each step only asks for what the next step depends on.",
+            "Initial data loading was optimised so a fresh company reaches a usable dashboard faster.",
+            "Result: shorter setup time and fewer user complaints across the 4 client businesses, including SMEs, that use the platform.",
+          ],
+          figures: [
+            {
+              src: "/Image/projects/zyscor-saas/01_login.png",
+              alt: "Zyscor sign-in screen",
+              caption: "Sign-in, the first step of the redesigned onboarding flow.",
+              width: 576,
+              height: 274,
+            },
+            {
+              src: "/Image/projects/zyscor-saas/02_dashboard.png",
+              alt: "Zyscor business dashboard",
+              caption: "The business dashboard a company lands on once setup is complete.",
+              width: 573,
+              height: 276,
+            },
+          ],
+        },
+        {
+          id: "construction-template",
+          heading: "Construction Template",
+          navLabel: "Template",
+          body:
+            "As project manager for the Construction template I led a 3-person team to resolve flow and logic issues that ran across ERP, POS and ESS, instead of patching each module in isolation.",
+          bullets: [
+            "Mapped each construction workflow end to end across the three modules before changing code, so a fix in one module did not break another.",
+            "Split the work across the team and reviewed the results against the mapped flows.",
+          ],
+          figures: [
+            {
+              src: "/Image/projects/zyscor-saas/03_pos.png",
+              alt: "Zyscor point of sale module",
+              caption: "Point of sale module.",
+              width: 576,
+              height: 275,
+            },
+            {
+              src: "/Image/projects/zyscor-saas/04_crm.png",
+              alt: "Zyscor customer management module",
+              caption: "Customer management inside the ERP module.",
+              width: 576,
+              height: 275,
+            },
+          ],
+        },
+        {
+          id: "security",
+          heading: "Account Security",
+          navLabel: "Security",
+          body:
+            "Business owners keep company and employee data on the platform, so the account layer was hardened.",
+          bullets: [
+            "Stricter password rules.",
+            "Encryption of sensitive data.",
+            "Multi-factor authentication.",
+            "Email and phone verification for account recovery.",
+          ],
+        },
+      ],
+    },
+  },
+  {
+    slug: "construction-management-system",
+    title: "Construction Management System",
+    category: "Full Stack · Work Project",
+    group: "fullstack",
+    description: "Built and integrated modules for an in-house construction management system at PT. Gasni Aditama, used across 15 active projects by 12 field staff for scheduling, attendance, field reporting and a live client portal.",
+    tags: ["PHP", "CodeIgniter 3", "MySQL", "REST API"],
+    longDescription:
+      "Before this system, PT. Gasni Aditama ran its projects on WhatsApp groups and paper. Schedules, attendance, field reports and payment terms lived in different places, and clients had to ask to know how their project was going. I worked as Full Stack Developer and System Analyst, mapping the owner's standard operating procedures into one system that covers scheduling, attendance, field reporting, project finance and a client portal.",
+    coverImage: "/Image/projects/construction-management/01_schedule.png",
+    videoUrl: "https://drive.google.com/file/d/1DmT4Uc0tG3EYb5IFkKmkaW3SRK2DzqH9/view?usp=sharing",
+    caseStudy: {
+      context:
+        "PT. Gasni Aditama, BSD Tangerang · Jul 2025 - Sep 2026 · Role: Full Stack Developer & System Analyst · Demo video uses dummy data.",
+      problemHeading: "The Problem",
+      problem: [
+        "Project information was spread across WhatsApp chats and paper forms. The project manager had to chase field staff for updates, and nobody had one view of schedule, progress and money for a project.",
+        "Clients had no direct view of their project. Every question about progress or payment terms went through a phone call or a chat message.",
+      ],
+      highlights: [
+        { label: "Active Projects", value: "15" },
+        { label: "Field Staff", value: "12" },
+        { label: "Lebaran Break Handled", value: "14 days" },
+        { label: "Stack", value: "CI3 · MySQL" },
+      ],
+      sections: [
+        {
+          id: "sop-mapping",
+          heading: "From SOP to System",
+          navLabel: "SOP",
+          body:
+            "The design started from the owner's standard operating procedures, not from screens. Each procedure became a flow with a clear owner and a clear hand-off.",
+          bullets: [
+            "Scheduling with weighted work items and weekly milestones, so physical progress and financial progress can be compared side by side.",
+            "Attendance monitoring linked to the fingerprint system.",
+            "A pause-and-resync mechanism for the 14-day Lebaran break, so schedules shift as a whole instead of every item showing as late.",
+          ],
+          figures: [
+            {
+              src: "/Image/projects/construction-management/01_schedule.png",
+              alt: "Project progress comparison and schedule timeline",
+              caption: "Progress comparison (financial, physical, capital spend) above the weekly schedule timeline.",
+              width: 1600,
+              height: 737,
+            },
+            {
+              src: "/Image/projects/construction-management/02_attendance.png",
+              alt: "Real-time attendance monitoring",
+              caption: "Real-time attendance monitoring fed by the fingerprint system.",
+              width: 768,
+              height: 356,
+            },
+          ],
+        },
+        {
+          id: "reporting",
+          heading: "Field Reporting & Review",
+          navLabel: "Reporting",
+          body:
+            "Field staff submit their reports from the system, the project manager reviews them, and approved updates flow through to the client dashboard.",
+          bullets: [
+            "Tasks are assigned to field staff with a deadline and a progress bar, and closed by uploading the result.",
+            "Only reviewed updates reach the client, so the client view stays accurate.",
+            "Payment terms per project are tracked with proof of payment attached to each term.",
+          ],
+          figures: [
+            {
+              src: "/Image/projects/construction-management/03_report_review.png",
+              alt: "Field staff task list with report upload",
+              caption: "Task list for a site engineer: each report request has a deadline, a status and an upload step.",
+              width: 767,
+              height: 350,
+            },
+            {
+              src: "/Image/projects/construction-management/04_project_finance.png",
+              alt: "Project payment terms management",
+              caption: "Payment terms per project, with paid amount, remaining balance and proof of payment.",
+              width: 576,
+              height: 264,
+            },
+          ],
+        },
+        {
+          id: "client-portal",
+          heading: "Client Portal",
+          navLabel: "Client Portal",
+          body:
+            "The client portal came from a client request during a demo. Clients now see weekly progress, field photos and the payment schedule for their own project without having to ask.",
+          figures: [
+            {
+              src: "/Image/projects/construction-management/05_client_portal.png",
+              alt: "Client portal showing weekly progress and payment summary",
+              caption: "Client portal with weekly progress updates and payment summary (dummy data).",
+              width: 576,
+              height: 582,
+            },
+          ],
+        },
+        {
+          id: "impact",
+          heading: "Impact",
+          bullets: [
+            "Used across 15 active projects by 12 field staff.",
+            "Replaced WhatsApp and paper as the source of truth for schedule, progress and payment terms.",
+          ],
+        },
+      ],
+    },
+  },
+  {
+    slug: "suluh-perjuangan-cat",
+    title: "Suluh Perjuangan CAT: Computer Based Test Platform",
+    category: "Full Stack · Freelance Client",
+    group: "fullstack",
+    description: "Built a computer based test platform for DPC PDI Perjuangan Kabupaten Sleman, with a versioned question bank, randomized exam packages, live monitoring and exam integrity controls.",
+    tags: ["Laravel 12", "Vue 3", "Tailwind CSS", "MySQL"],
+    longDescription:
+      "A computer based test (CAT) platform built for DPC PDI Perjuangan Kabupaten Sleman between October and November 2026. Participants register, are verified by an admin, and sit timed exams that are scored automatically. Admins manage a versioned question bank, generate randomized exam packages, monitor exams live and export results. The repository is private, so this page describes the system and shows screenshots.",
+    coverImage: "/Image/projects/suluh-perjuangan-cat/00_home.png",
+    caseStudy: {
+      context:
+        "Freelance client project for DPC PDI Perjuangan Kabupaten Sleman · Oct - Nov 2026 · Role: Full Stack Developer · Private repository.",
+      problemHeading: "The Brief",
+      problem: [
+        "The client needed to run selection exams for many participants with results they could defend: every participant gets a fair package, nobody can quietly change a question after the fact, and cheating attempts leave a trace.",
+      ],
+      highlights: [
+        { label: "Roles", value: "Participant · Admin" },
+        { label: "Login", value: "WhatsApp + Token" },
+        { label: "Admin Security", value: "2FA" },
+        { label: "Delivered", value: "Nov 2026" },
+      ],
+      sections: [
+        {
+          id: "participant",
+          heading: "Participant Side",
+          navLabel: "Participant",
+          bullets: [
+            "Registration with admin verification before a participant can sit an exam.",
+            "Login with WhatsApp number and an exam token.",
+            "Timed exams with automatic scoring.",
+          ],
+          figures: [
+            {
+              src: "/Image/projects/suluh-perjuangan-cat/00_home.png",
+              alt: "Suluh Perjuangan CAT landing page",
+              caption: "Landing page for participants.",
+              width: 1600,
+              height: 1000,
+            },
+          ],
+        },
+        {
+          id: "admin",
+          heading: "Admin Side",
+          navLabel: "Admin",
+          bullets: [
+            "Versioned question bank: editing a question creates a new version, so results already recorded never change.",
+            "Excel import with duplicate detection.",
+            "Randomized exam packages generated from blueprints.",
+            "Live exam monitoring, results export, and score and pass-rate statistics.",
+          ],
+          figures: [
+            {
+              src: "/Image/projects/suluh-perjuangan-cat/01_question_bank.png",
+              alt: "Question bank management",
+              caption: "Question bank with versioning and Excel import.",
+              width: 1600,
+              height: 1000,
+            },
+            {
+              src: "/Image/projects/suluh-perjuangan-cat/02_exam_packages.png",
+              alt: "Exam package management",
+              caption: "Exam packages generated from blueprints.",
+              width: 1600,
+              height: 1000,
+            },
+            {
+              src: "/Image/projects/suluh-perjuangan-cat/03_results.png",
+              alt: "Exam results page",
+              caption: "Exam results with export.",
+              width: 1600,
+              height: 1000,
+            },
+            {
+              src: "/Image/projects/suluh-perjuangan-cat/04_statistics_demo.png",
+              alt: "Score and pass-rate statistics",
+              caption: "Score and pass-rate statistics. The numbers shown are demo data, not real exam results.",
+              width: 1600,
+              height: 1000,
+            },
+          ],
+        },
+        {
+          id: "integrity",
+          heading: "Exam Integrity",
+          navLabel: "Integrity",
+          bullets: [
+            "Single-tab lock so an exam cannot be opened twice.",
+            "Fullscreen exit and tab switching are logged as violations.",
+            "Two-factor authentication and lockout for admin accounts.",
+            "Encrypted login tokens and an audit log of admin actions.",
+          ],
+        },
+      ],
+    },
+  },
+  {
+    slug: "labsys-lims",
+    title: "Labsys: Laboratory Information Management System",
+    category: "Full Stack · Freelance Client",
+    group: "fullstack",
+    description: "Designed and built a laboratory information management system covering patients and samples, lab workflow, inventory, quality control and reporting, with multi-role access and automated PDF and Excel reports.",
+    tags: ["PHP", "CodeIgniter 3", "MySQL"],
+    longDescription:
+      "Labsys is a laboratory information management system built for a freelance client in 2025. I worked as System Analyst and Full Stack Developer, from mapping the lab's workflow to delivering the system. It covers five core areas: patient and sample management, lab workflow, inventory, quality control, and administration with reporting.",
+    coverImage: "/Image/projects/labsys/00_admin_dashboard.png",
+    videoUrl: "https://drive.google.com/file/d/1lnMD3o_TLkLInN0i83n6eK38dnsE5Q92/view?usp=sharing",
+    caseStudy: {
+      context:
+        "Freelance client project · 2025 · Role: System Analyst & Full Stack Developer.",
+      problemHeading: "The Brief",
+      problem: [
+        "The lab needed one system to follow a sample from registration to result, keep track of reagents and equipment, and produce reports without manual copying between spreadsheets.",
+      ],
+      highlights: [
+        { label: "Core Areas", value: "5" },
+        { label: "Access", value: "Multi-role" },
+        { label: "Reports", value: "PDF · Excel" },
+        { label: "Stack", value: "CI3 · MySQL" },
+      ],
+      sections: [
+        {
+          id: "modules",
+          heading: "Core Modules",
+          navLabel: "Modules",
+          bullets: [
+            "Patient and sample management.",
+            "Lab workflow from sample intake to result.",
+            "Inventory, with sample-to-inventory tracking.",
+            "Quality control.",
+            "Administration and reporting, with automated PDF and Excel reports.",
+          ],
+          figures: [
+            {
+              src: "/Image/projects/labsys/00_admin_dashboard.png",
+              alt: "Labsys admin dashboard",
+              caption: "Admin dashboard.",
+              width: 1600,
+              height: 1000,
+            },
+            {
+              src: "/Image/projects/labsys/01_sample_data.png",
+              alt: "Sample data management",
+              caption: "Sample data management.",
+              width: 1600,
+              height: 1000,
+            },
+            {
+              src: "/Image/projects/labsys/02_sample_inventory.png",
+              alt: "Sample inventory",
+              caption: "Sample inventory, linking each sample to the stock it uses.",
+              width: 1600,
+              height: 1000,
+            },
+            {
+              src: "/Image/projects/labsys/03_lab_inventory.png",
+              alt: "Lab inventory",
+              caption: "Lab inventory for reagents and equipment.",
+              width: 1600,
+              height: 1000,
+            },
+          ],
+        },
+        {
+          id: "access",
+          heading: "Roles & Reporting",
+          navLabel: "Roles",
+          bullets: [
+            "Multi-role access so each staff member only sees the screens for their job.",
+            "Reports are generated automatically as PDF and Excel instead of being assembled by hand.",
+          ],
+        },
+      ],
+    },
+  },
+  {
+    slug: "kreasikan",
+    title: "KreasiKan: AI-Powered Social Media Content Platform",
+    category: "Full Stack · GEMASTIK",
+    group: "fullstack",
+    description: "Designed the architecture and built an AI content platform for social media: a five-step async AI pipeline, semantic search with pgvector, Stripe subscriptions and credits, and Cloudflare R2 storage.",
+    tags: ["PostgreSQL", "pgvector", "Stripe", "Cloudflare R2", "AI Pipeline"],
+    longDescription:
+      "KreasiKan is a group project for GEMASTIK 2025 that helps businesses plan and produce social media content with AI. I worked as System Analyst and Full Stack Developer: I designed the architecture, API contracts, multi-tenant isolation and the credit ledger, then built the AI pipeline, search, payments and storage.",
+    coverImage: "/Image/projects/kreasikan/01_home.png",
+    demoUrl: "https://www.kreasikan.app/",
+    videoUrl: "https://drive.google.com/file/d/1Oi9Gu3MWFFbZQf3bvvgyheJqu02vzYEA/view?usp=sharing",
+    caseStudy: {
+      context:
+        "GEMASTIK 2025 · Group project · Role: System Analyst & Full Stack Developer.",
+      problemHeading: "The Idea",
+      problem: [
+        "Small businesses know they need regular social media content but rarely have the time to plan a campaign, write the posts and keep a calendar. KreasiKan turns a short brief into a campaign plan, content and a schedule.",
+      ],
+      highlights: [
+        { label: "AI Pipeline Steps", value: "5" },
+        { label: "Search", value: "pgvector" },
+        { label: "Payments", value: "Stripe" },
+        { label: "Competition", value: "GEMASTIK" },
+      ],
+      sections: [
+        {
+          id: "architecture",
+          heading: "Architecture",
+          navLabel: "Architecture",
+          bullets: [
+            "Designed the system architecture and API contracts so team members could build in parallel.",
+            "Multi-tenant isolation so each business only ever sees its own data.",
+            "A credit ledger that records every credit earned and spent, so balances can always be traced.",
+          ],
+        },
+        {
+          id: "features",
+          heading: "What I Built",
+          navLabel: "Features",
+          bullets: [
+            "An asynchronous five-step AI pipeline for content generation, so long jobs do not block the user.",
+            "Semantic search with pgvector.",
+            "Stripe subscriptions and credit purchases.",
+            "File storage on Cloudflare R2.",
+          ],
+          figures: [
+            {
+              src: "/Image/projects/kreasikan/01_home.png",
+              alt: "KreasiKan home page",
+              caption: "Home page.",
+              width: 573,
+              height: 279,
+            },
+            {
+              src: "/Image/projects/kreasikan/02_create_content.png",
+              alt: "Content creation screen",
+              caption: "Creating content with AI.",
+              width: 574,
+              height: 275,
+            },
+            {
+              src: "/Image/projects/kreasikan/03_campaign_plan.png",
+              alt: "Campaign plan",
+              caption: "A generated campaign plan.",
+              width: 456,
+              height: 214,
+            },
+            {
+              src: "/Image/projects/kreasikan/04_content_calendar.png",
+              alt: "Content calendar",
+              caption: "Content calendar.",
+              width: 435,
+              height: 294,
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
     slug: "pivora-trading-journal",
     title: "Pivora Trading Journal Application",
     category: "Full Stack",
@@ -2454,14 +2920,5 @@ export const projects: Project[] = [
     description: "Developed a multi-tenant SaaS platform for laundry business and client management, featuring QRIS integration and AI business recommendations.",
     tags: ["PHP", "CodeIgniter", "MySQL", "QRIS"],
     longDescription: "A multi-tenant SaaS platform built to simplify day-to-day operations for small laundry business owners. Key features include comprehensive financial recording, real-time inventory tracking, automated QRIS payment integration, and AI-powered business recommendations to optimize revenue streams.",
-  },
-  {
-    slug: "construction-management-system",
-    title: "Construction Management System",
-    category: "Full Stack",
-    group: "fullstack",
-    description: "Developed and deployed an in-house construction management system for project tracking, operational reporting, resource management, and internal business workflows.",
-    tags: ["PHP", "CI3", "MySQL", "REST API"],
-    longDescription: "Developed for CV Gasni Aditama Konstruksi, this comprehensive construction management system solves multiple business operational challenges. The platform centralizes project tracking, resource management, and reporting, replacing fragmented manual processes. It was successfully deployed to production and is actively used by the company's stakeholders.",
   },
 ];

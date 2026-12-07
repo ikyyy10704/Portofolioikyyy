@@ -2,6 +2,7 @@ import type { ProjectTranslation } from "../localize";
 import { bankingTranslations } from "./banking";
 import { miningTranslations } from "./mining";
 import { otherTranslations } from "./other";
+import { fullstackTranslations } from "./fullstack";
 
 /**
  * Indonesian text for each project, keyed by slug.
@@ -13,4 +14,5 @@ export const projectTranslations: Record<string, ProjectTranslation> = {
   ...bankingTranslations,
   ...miningTranslations,
   ...otherTranslations,
+  ...fullstackTranslations,
 };
