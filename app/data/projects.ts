@@ -2655,7 +2655,7 @@ export const projects: Project[] = [
     tags: ["Laravel 12", "Vue 3", "Tailwind CSS", "MySQL"],
     longDescription:
       "A computer based test (CAT) platform built for DPC PDI Perjuangan Kabupaten Sleman between October and November 2026. Participants register, are verified by an admin, and sit timed exams that are scored automatically. Admins manage a versioned question bank, generate randomized exam packages, monitor exams live and export results. The repository is private, so this page describes the system and shows screenshots.",
-    coverImage: "/Image/projects/suluh-perjuangan-cat/00_home.png",
+    coverImage: "/Image/projects/suluh-perjuangan-cat/00_cover_laptop.png",
     caseStudy: {
       context:
         "Freelance client project for DPC PDI Perjuangan Kabupaten Sleman · Oct - Nov 2026 · Role: Full Stack Developer · Private repository.",
@@ -2753,7 +2753,7 @@ export const projects: Project[] = [
     tags: ["PHP", "CodeIgniter 3", "MySQL"],
     longDescription:
       "Labsys is a laboratory information management system built for a freelance client in 2025. I worked as System Analyst and Full Stack Developer, from mapping the lab's workflow to delivering the system. It covers five core areas: patient and sample management, lab workflow, inventory, quality control, and administration with reporting.",
-    coverImage: "/Image/projects/labsys/00_admin_dashboard.png",
+    coverImage: "/Image/projects/labsys/00_cover_laptop.png",
     videoUrl: "https://drive.google.com/file/d/1lnMD3o_TLkLInN0i83n6eK38dnsE5Q92/view?usp=sharing",
     caseStudy: {
       context:
@@ -2920,7 +2920,7 @@ export const projects: Project[] = [
     description: "Developed a multi-tenant SaaS platform for laundry business and client management, featuring QRIS integration and AI business recommendations.",
     tags: ["PHP", "CodeIgniter", "MySQL", "QRIS"],
     longDescription: "A multi-tenant SaaS platform built to simplify day-to-day operations for small laundry business owners. Key features include comprehensive financial recording, real-time inventory tracking, automated QRIS payment integration, and AI-powered business recommendations to optimize revenue streams.",
-    coverImage: "/Image/projects/kixera-laundry/01_owner_dashboard.png",
+    coverImage: "/Image/projects/kixera-laundry/00_cover_laptop.png",
     caseStudy: {
       context: "Multi-tenant SaaS for shoe and laundry care businesses · Role: Full Stack Developer · Screens below come from the static mockup with dummy data.",
       problemHeading: "The Problem",
