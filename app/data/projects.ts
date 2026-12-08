@@ -2221,7 +2221,7 @@ export const projects: Project[] = [
     tags: ["Computer Vision", "YOLO", "Streamlit", "Knowledge Base"],
     longDescription:
       "The Data Science workstream of Jivara, a capstone for DBS Foundation Coding Camp 2026. My role was not to train the final model but to build everything it stands on: a validated YOLO image dataset, an Indonesian nutrition catalogue, a cleaned BPOM drug registry, and a knowledge base that links a detected food all the way to a drug interaction warning. Delivered as reproducible notebooks, documented handoff artefacts for the AI Engineer and Backend, and a Streamlit dashboard for exploring the results.",
-    coverImage: "/Image/projects/jivara/00_summary_ds_pipeline_evaluation.png",
+    coverImage: "/Image/projects/jivara/00_cover_laptop.png",
     demoUrl: "https://jivara-t94bpyvj8wv6d5ddarynro.streamlit.app/",
     caseStudy: {
       context:
@@ -2448,7 +2448,7 @@ export const projects: Project[] = [
     tags: ["React", "TypeScript", "Supabase", "Tailwind CSS", "Multi-tenant SaaS"],
     longDescription:
       "Zyscor is a multi-tenant SaaS platform from PT. Zyscor Teknologi Digital that gives small and medium businesses one place for ERP, point of sale and employee self service. I joined in September 2026 as Full Stack Developer and System Analyst, and also act as project manager for the Construction industry template. My work covers the core onboarding flow, the Construction template across all three modules, and the account security layer.",
-    coverImage: "/Image/projects/zyscor-saas/02_dashboard.png",
+    coverImage: "/Image/projects/zyscor-saas/00_cover_laptop.png",
     demoUrl: "https://www.zyscor.com/",
     caseStudy: {
       context:
@@ -2546,7 +2546,7 @@ export const projects: Project[] = [
     tags: ["PHP", "CodeIgniter 3", "MySQL", "REST API"],
     longDescription:
       "Before this system, PT. Gasni Aditama Konstruksi ran its projects on WhatsApp groups and paper. Schedules, attendance, field reports and payment terms lived in different places, and clients had to ask to know how their project was going. I worked as Full Stack Developer and System Analyst, mapping the owner's standard operating procedures into one system that covers scheduling, attendance, field reporting, project finance and a client portal.",
-    coverImage: "/Image/projects/construction-management/01_schedule.png",
+    coverImage: "/Image/projects/construction-management/00_cover_laptop.png",
     videoUrl: "https://drive.google.com/file/d/1DmT4Uc0tG3EYb5IFkKmkaW3SRK2DzqH9/view?usp=sharing",
     caseStudy: {
       context:
@@ -2832,7 +2832,7 @@ export const projects: Project[] = [
     tags: ["PostgreSQL", "pgvector", "Stripe", "Cloudflare R2", "AI Pipeline"],
     longDescription:
       "KreasiKan is a group project for GEMASTIK 2025 that helps businesses plan and produce social media content with AI. I worked as System Analyst and Full Stack Developer: I designed the architecture, API contracts, multi-tenant isolation and the credit ledger, then built the AI pipeline, search, payments and storage.",
-    coverImage: "/Image/projects/kreasikan/01_home.png",
+    coverImage: "/Image/projects/kreasikan/00_cover_laptop.png",
     demoUrl: "https://www.kreasikan.app/",
     videoUrl: "https://drive.google.com/file/d/1Oi9Gu3MWFFbZQf3bvvgyheJqu02vzYEA/view?usp=sharing",
     caseStudy: {
@@ -2914,11 +2914,91 @@ export const projects: Project[] = [
   },
   {
     slug: "saas-laundry-management",
-    title: "SaaS Laundry Management System",
+    title: "KixEra: SaaS Laundry Management System",
     category: "Full Stack",
     group: "fullstack",
     description: "Developed a multi-tenant SaaS platform for laundry business and client management, featuring QRIS integration and AI business recommendations.",
     tags: ["PHP", "CodeIgniter", "MySQL", "QRIS"],
     longDescription: "A multi-tenant SaaS platform built to simplify day-to-day operations for small laundry business owners. Key features include comprehensive financial recording, real-time inventory tracking, automated QRIS payment integration, and AI-powered business recommendations to optimize revenue streams.",
+    coverImage: "/Image/projects/kixera-laundry/01_owner_dashboard.png",
+    caseStudy: {
+      context: "Multi-tenant SaaS for shoe and laundry care businesses · Role: Full Stack Developer · Screens below come from the static mockup with dummy data.",
+      problemHeading: "The Problem",
+      problem: [
+        "Small laundry owners often track orders, payments, stock and expenses in separate notes, so they rarely see how the business is really doing. KixEra puts orders, services, customers, inventory and finance for every branch in one place.",
+      ],
+      highlights: [
+        { label: "Tenancy", value: "Multi-tenant" },
+        { label: "Payments", value: "QRIS" },
+        { label: "Insights", value: "AI" },
+        { label: "Stack", value: "CI · MySQL" },
+      ],
+      sections: [
+        {
+          id: "owner",
+          heading: "Owner Workspace",
+          navLabel: "Owner",
+          body: "Each business owner gets a workspace for their own branches.",
+          bullets: [
+            "Dashboard with branch performance, revenue trend, service mix and an AI insight panel.",
+            "Order management per branch with status tracking.",
+            "Financial records for income and expenses, with cash flow and expense breakdown.",
+            "Service catalogue with price and estimated duration.",
+          ],
+          figures: [
+            {
+              src: "/Image/projects/kixera-laundry/00_home.png",
+              alt: "KixEra landing page",
+              caption: "Landing page.",
+              width: 1440,
+              height: 900,
+            },
+            {
+              src: "/Image/projects/kixera-laundry/01_owner_dashboard.png",
+              alt: "Owner dashboard",
+              caption: "Owner dashboard with branch performance and AI insight (dummy data).",
+              width: 1440,
+              height: 900,
+            },
+            {
+              src: "/Image/projects/kixera-laundry/02_orders.png",
+              alt: "Order management",
+              caption: "Order management per branch.",
+              width: 1440,
+              height: 900,
+            },
+            {
+              src: "/Image/projects/kixera-laundry/03_finance.png",
+              alt: "Financial report",
+              caption: "Financial report with cash flow and expense breakdown.",
+              width: 1440,
+              height: 900,
+            },
+            {
+              src: "/Image/projects/kixera-laundry/04_services.png",
+              alt: "Service catalogue",
+              caption: "Service catalogue.",
+              width: 1440,
+              height: 900,
+            },
+          ],
+        },
+        {
+          id: "platform",
+          heading: "Platform Admin",
+          navLabel: "Admin",
+          body: "A super admin manages the SaaS itself: business owners, subscription packages, billing, master data and system monitoring.",
+          figures: [
+            {
+              src: "/Image/projects/kixera-laundry/05_admin_dashboard.png",
+              alt: "Super admin dashboard",
+              caption: "Super admin dashboard with subscription status and owner growth (dummy data).",
+              width: 1440,
+              height: 900,
+            },
+          ],
+        },
+      ],
+    },
   },
 ];

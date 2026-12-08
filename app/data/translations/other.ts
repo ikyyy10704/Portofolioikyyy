@@ -567,12 +567,46 @@ export const otherTranslations: Record<string, ProjectTranslation> = {
   },
 
   "saas-laundry-management": {
-    title: "Sistem Manajemen Laundry SaaS",
+    title: "KixEra: Sistem Manajemen Laundry SaaS",
     category: "Full Stack",
     description:
       "Mengembangkan platform SaaS multi-tenant untuk manajemen bisnis laundry dan pelanggannya, dilengkapi integrasi QRIS dan rekomendasi bisnis berbasis AI.",
     longDescription:
       "Platform SaaS multi-tenant yang dibangun untuk menyederhanakan operasional harian pemilik usaha laundry kecil. Fitur utamanya mencakup pencatatan keuangan yang menyeluruh, pemantauan stok secara real-time, integrasi pembayaran QRIS otomatis, dan rekomendasi bisnis berbasis AI untuk mengoptimalkan aliran pendapatan.",
+    caseStudy: {
+      context: "SaaS multi-tenant untuk usaha laundry dan perawatan sepatu · Peran: Full Stack Developer · Tampilan di bawah diambil dari mockup statis dengan data dummy.",
+      problemHeading: "Masalah",
+      problem: [
+        "Pemilik laundry kecil sering mencatat pesanan, pembayaran, stok, dan pengeluaran di catatan terpisah, sehingga jarang tahu kondisi usahanya yang sebenarnya. KixEra menyatukan pesanan, layanan, pelanggan, inventaris, dan keuangan semua cabang di satu tempat.",
+      ],
+      highlightLabels: ["Tenant", "Pembayaran", "Insight", "Stack"],
+      sections: {
+        owner: {
+          heading: "Ruang Kerja Pemilik",
+          navLabel: "Pemilik",
+          body: "Setiap pemilik usaha punya ruang kerja untuk cabang-cabangnya sendiri.",
+          bullets: [
+            "Dashboard performa cabang, tren pendapatan, komposisi layanan, dan panel insight AI.",
+            "Manajemen pesanan per cabang dengan pelacakan status.",
+            "Pencatatan keuangan pemasukan dan pengeluaran, lengkap dengan arus kas dan rincian biaya.",
+            "Katalog layanan dengan harga dan estimasi waktu.",
+          ],
+          captions: [
+            "Halaman utama.",
+            "Dashboard pemilik dengan performa cabang dan insight AI (data dummy).",
+            "Manajemen pesanan per cabang.",
+            "Laporan keuangan dengan arus kas dan rincian biaya.",
+            "Katalog layanan.",
+          ],
+        },
+        platform: {
+          heading: "Admin Platform",
+          navLabel: "Admin",
+          body: "Super admin mengelola SaaS-nya: pemilik usaha, paket langganan, penagihan, data master, dan pemantauan sistem.",
+          captions: ["Dashboard super admin dengan status langganan dan pertumbuhan pemilik usaha (data dummy)."],
+        },
+      },
+    },
   },
 
 };

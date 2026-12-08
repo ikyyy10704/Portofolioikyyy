@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { FadeIn } from "./FadeIn";
 import { ProjectCover } from "./ProjectCover";
@@ -89,16 +90,30 @@ export function ProjectsGrid({ projects }: { projects: Project[] }) {
               href={`/project/${project.slug}`}
               className="group relative flex aspect-[4/5] sm:aspect-square md:aspect-[4/5] w-full flex-col justify-end overflow-hidden rounded-3xl bg-slate-200 dark:bg-slate-800"
             >
-              {/* Cover art bertema: chart untuk project data, stack aplikasi untuk full stack. */}
-              <ProjectCover
-                group={project.group}
-                variant={index}
-                uid={project.slug}
-                className="absolute inset-0 h-full w-full transition-transform duration-700 group-hover:scale-105"
-              />
+              {/* Gambar proyek (sama dengan portofolio PDF) bila ada; selain itu cover art bertema. */}
+              {project.coverImage ? (
+                <div className="absolute inset-0 bg-gradient-to-b from-slate-50 to-slate-200 dark:from-slate-800 dark:to-slate-900">
+                  <div className="absolute inset-x-0 top-0 bottom-[38%] transition-transform duration-700 group-hover:scale-105">
+                    <Image
+                      src={project.coverImage}
+                      alt=""
+                      fill
+                      sizes="(min-width: 1280px) 26rem, (min-width: 768px) 50vw, 100vw"
+                      className="object-contain p-6"
+                    />
+                  </div>
+                </div>
+              ) : (
+                <ProjectCover
+                  group={project.group}
+                  variant={index}
+                  uid={project.slug}
+                  className="absolute inset-0 h-full w-full transition-transform duration-700 group-hover:scale-105"
+                />
+              )}
 
               {/* Overlay Gradient Hitam di bawah teks */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-80 transition-opacity group-hover:opacity-100" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 via-35% to-transparent to-60% opacity-80 transition-opacity group-hover:opacity-100" />
 
               {/* Konten Text */}
               <div className="relative z-10 flex flex-col justify-end p-6 md:p-8">
