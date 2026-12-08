@@ -4,6 +4,7 @@ import { Navbar } from "./Navbar";
 import Image from "next/image";
 import { Code2, LineChart, Palette } from "lucide-react";
 import { ScrollText } from "./ScrollText";
+import { SkillIcon } from "./SkillIcon";
 import { FadeIn } from "./FadeIn";
 import { projects } from "./data/projects";
 import { ProjectsGrid } from "./ProjectsGrid";
@@ -199,7 +200,8 @@ export default function Home() {
                   <p className="relative mt-2 text-sm leading-6 text-slate-500 dark:text-slate-400">{group.subtitle}</p>
                   <div className="relative mt-6 flex flex-wrap gap-2">
                     {group.items.map((item) => (
-                      <span key={item} className="rounded-lg border border-cyan-300/30 bg-cyan-50 px-3 py-1 text-sm text-cyan-700 transition-colors hover:border-cyan-400/60 hover:bg-cyan-100 dark:border-cyan-300/20 dark:bg-cyan-300/10 dark:text-cyan-100 dark:hover:bg-cyan-300/20">
+                      <span key={item} className="inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 shadow-sm transition-all hover:-translate-y-0.5 hover:border-cyan-400/60 hover:shadow-md dark:border-white/10 dark:bg-white/[0.06] dark:text-slate-100 dark:hover:border-cyan-300/40">
+                        <SkillIcon name={item} />
                         {item}
                       </span>
                     ))}
