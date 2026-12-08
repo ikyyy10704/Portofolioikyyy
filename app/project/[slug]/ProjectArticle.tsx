@@ -8,7 +8,7 @@ import { FadeIn } from "../../FadeIn";
 import { ProjectCover } from "../../ProjectCover";
 import { useLanguage } from "../../i18n/LanguageProvider";
 import { siteContent } from "../../i18n/content";
-import { ExternalLink, Code, FileText, CheckCircle2 } from "lucide-react";
+import { ExternalLink, Code, FileText, CheckCircle2, PlayCircle } from "lucide-react";
 
 export function ProjectArticle({ slug }: { slug: string }) {
   const { language } = useLanguage();
@@ -240,6 +240,18 @@ export function ProjectArticle({ slug }: { slug: string }) {
             >
               <ExternalLink size={18} />
               {content.detail.visitSite}
+            </a>
+          )}
+
+          {project.videoUrl && (
+            <a
+              href={project.videoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 rounded-full border border-slate-300 bg-transparent px-6 py-3 font-bold text-slate-900 transition hover:bg-slate-50 dark:border-white/20 dark:text-white dark:hover:bg-white/5"
+            >
+              <PlayCircle size={18} />
+              {content.detail.watchVideo}
             </a>
           )}
 
