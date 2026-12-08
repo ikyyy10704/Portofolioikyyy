@@ -65,12 +65,12 @@ export const fullstackTranslations: Record<string, ProjectTranslation> = {
     title: "Sistem Manajemen Konstruksi",
     category: "Full Stack · Proyek Kerja",
     description:
-      "Membangun dan mengintegrasikan modul sistem manajemen konstruksi internal di PT. Gasni Aditama, dipakai di 15 proyek aktif oleh 12 staf lapangan untuk penjadwalan, absensi, laporan lapangan, dan portal klien real-time.",
+      "Membangun dan mengintegrasikan modul sistem manajemen konstruksi internal di PT. Gasni Aditama Konstruksi, dipakai di 15 proyek aktif oleh 12 staf lapangan untuk penjadwalan, absensi, laporan lapangan, dan portal klien real-time.",
     longDescription:
-      "Sebelum sistem ini ada, PT. Gasni Aditama menjalankan proyeknya lewat grup WhatsApp dan kertas. Jadwal, absensi, laporan lapangan, dan termin pembayaran tersimpan di tempat berbeda, dan klien harus bertanya untuk tahu perkembangan proyeknya. Saya bekerja sebagai Full Stack Developer dan System Analyst, memetakan SOP pemilik perusahaan menjadi satu sistem yang mencakup penjadwalan, absensi, laporan lapangan, keuangan proyek, dan portal klien.",
+      "Sebelum sistem ini ada, PT. Gasni Aditama Konstruksi menjalankan proyeknya lewat grup WhatsApp dan kertas. Jadwal, absensi, laporan lapangan, dan termin pembayaran tersimpan di tempat berbeda, dan klien harus bertanya untuk tahu perkembangan proyeknya. Saya bekerja sebagai Full Stack Developer dan System Analyst, memetakan SOP pemilik perusahaan menjadi satu sistem yang mencakup penjadwalan, absensi, laporan lapangan, keuangan proyek, dan portal klien.",
     caseStudy: {
       context:
-        "PT. Gasni Aditama, BSD Tangerang · Jul 2025 - Sep 2026 · Peran: Full Stack Developer & System Analyst · Video demo memakai data dummy.",
+        "PT. Gasni Aditama Konstruksi, BSD Tangerang · Jul 2025 - Sep 2026 · Peran: Full Stack Developer & System Analyst · Video demo memakai data dummy.",
       problemHeading: "Masalah",
       problem: [
         "Informasi proyek tersebar di chat WhatsApp dan formulir kertas. Project manager harus mengejar staf lapangan untuk update, dan tidak ada satu tampilan yang menyatukan jadwal, progres, dan keuangan sebuah proyek.",

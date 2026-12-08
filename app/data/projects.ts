@@ -2542,15 +2542,15 @@ export const projects: Project[] = [
     title: "Construction Management System",
     category: "Full Stack · Work Project",
     group: "fullstack",
-    description: "Built and integrated modules for an in-house construction management system at PT. Gasni Aditama, used across 15 active projects by 12 field staff for scheduling, attendance, field reporting and a live client portal.",
+    description: "Built and integrated modules for an in-house construction management system at PT. Gasni Aditama Konstruksi, used across 15 active projects by 12 field staff for scheduling, attendance, field reporting and a live client portal.",
     tags: ["PHP", "CodeIgniter 3", "MySQL", "REST API"],
     longDescription:
-      "Before this system, PT. Gasni Aditama ran its projects on WhatsApp groups and paper. Schedules, attendance, field reports and payment terms lived in different places, and clients had to ask to know how their project was going. I worked as Full Stack Developer and System Analyst, mapping the owner's standard operating procedures into one system that covers scheduling, attendance, field reporting, project finance and a client portal.",
+      "Before this system, PT. Gasni Aditama Konstruksi ran its projects on WhatsApp groups and paper. Schedules, attendance, field reports and payment terms lived in different places, and clients had to ask to know how their project was going. I worked as Full Stack Developer and System Analyst, mapping the owner's standard operating procedures into one system that covers scheduling, attendance, field reporting, project finance and a client portal.",
     coverImage: "/Image/projects/construction-management/01_schedule.png",
     videoUrl: "https://drive.google.com/file/d/1DmT4Uc0tG3EYb5IFkKmkaW3SRK2DzqH9/view?usp=sharing",
     caseStudy: {
       context:
-        "PT. Gasni Aditama, BSD Tangerang · Jul 2025 - Sep 2026 · Role: Full Stack Developer & System Analyst · Demo video uses dummy data.",
+        "PT. Gasni Aditama Konstruksi, BSD Tangerang · Jul 2025 - Sep 2026 · Role: Full Stack Developer & System Analyst · Demo video uses dummy data.",
       problemHeading: "The Problem",
       problem: [
         "Project information was spread across WhatsApp chats and paper forms. The project manager had to chase field staff for updates, and nobody had one view of schedule, progress and money for a project.",

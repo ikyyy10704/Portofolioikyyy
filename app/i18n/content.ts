@@ -155,7 +155,7 @@ const english: SiteContent = {
       },
       {
         role: "Full Stack Developer",
-        company: "PT. Gasni Aditama",
+        company: "PT. Gasni Aditama Konstruksi",
         date: "Jul 2025 - Sep 2026",
         description: [
           "Built and integrated new modules (PHP/CodeIgniter 3, MySQL, REST API) for an in-house construction management system used across 15 active projects by 12 field staff.",
@@ -335,7 +335,7 @@ const indonesian: SiteContent = {
       },
       {
         role: "Full Stack Developer",
-        company: "PT. Gasni Aditama",
+        company: "PT. Gasni Aditama Konstruksi",
         date: "Jul 2025 - Sep 2026",
         description: [
           "Membangun dan mengintegrasikan modul baru (PHP/CodeIgniter 3, MySQL, REST API) untuk sistem manajemen konstruksi internal yang dipakai di 15 proyek aktif oleh 12 staf lapangan.",
