@@ -88,7 +88,7 @@ export function ProjectsGrid({ projects }: { projects: Project[] }) {
           <FadeIn key={`${activeFilter}-${project.slug}`} delay={index * 100}>
             <a
               href={`/project/${project.slug}`}
-              className="group relative flex aspect-[4/5] sm:aspect-square md:aspect-[4/5] w-full flex-col justify-end overflow-hidden rounded-3xl bg-slate-200 dark:bg-slate-800"
+              className="group relative flex aspect-square md:aspect-[4/5] w-full flex-col justify-end overflow-hidden rounded-3xl bg-slate-200 dark:bg-slate-800"
             >
               {/* Gambar proyek (sama dengan portofolio PDF) bila ada; selain itu cover art bertema. */}
               {project.coverImage ? (

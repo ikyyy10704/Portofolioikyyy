@@ -51,10 +51,10 @@ export default function Home() {
 
       {/* ─── HERO ─── */}
       <ScrollText />
-      <section id="home" className="relative z-10 mx-auto grid max-w-7xl gap-10 px-4 pt-40 pb-16 sm:px-6 sm:pb-20 lg:grid-cols-[1.05fr_0.95fr] lg:px-8 lg:pb-28">
+      <section id="home" className="relative z-10 mx-auto grid max-w-7xl gap-10 px-4 pt-28 pb-16 sm:px-6 sm:pt-40 sm:pb-20 lg:grid-cols-[1.05fr_0.95fr] lg:px-8 lg:pb-28">
         <div className="flex flex-col justify-center">
           <FadeIn delay={0}>
-            <p className="mb-5 w-fit rounded-full border border-cyan-400/40 bg-cyan-400/10 px-3 py-1 text-xs font-bold uppercase tracking-[0.2em] text-cyan-600 dark:text-cyan-300">
+            <p className="mb-5 w-fit rounded-full border border-cyan-400/40 bg-cyan-400/10 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.15em] text-cyan-600 sm:text-xs sm:tracking-[0.2em] dark:text-cyan-300">
               {content.hero.badge}
             </p>
           </FadeIn>
@@ -108,7 +108,7 @@ export default function Home() {
           </div>
 
           {/* Ornamen Terapung: Social Media */}
-          <div className="absolute -left-6 bottom-12 flex gap-4 rounded-full border border-slate-200/80 bg-white/80 px-6 py-4 shadow-xl backdrop-blur-xl dark:border-white/10 dark:bg-slate-900/80">
+          <div className="absolute left-3 bottom-6 flex gap-4 rounded-full sm:-left-6 sm:bottom-12 border border-slate-200/80 bg-white/80 px-6 py-4 shadow-xl backdrop-blur-xl dark:border-white/10 dark:bg-slate-900/80">
             {/* Instagram */}
             <a href="https://www.instagram.com/rizkypgestu?igsh=MTFtN21leDBibzh4Yg%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="text-slate-500 transition-colors hover:scale-110 hover:text-cyan-500 dark:text-slate-400 dark:hover:text-cyan-400">
               <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

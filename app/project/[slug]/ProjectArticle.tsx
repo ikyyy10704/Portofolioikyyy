@@ -74,7 +74,7 @@ export function ProjectArticle({ slug }: { slug: string }) {
         {/* Hero: chart kunci bila project punya, selain itu cover art bertema. */}
         {project.coverImage ? (
           <div
-            className={`relative aspect-video w-full overflow-hidden rounded-3xl border p-4 sm:p-6 ${
+            className={`relative aspect-[4/3] w-full overflow-hidden rounded-3xl border p-2 sm:aspect-video sm:p-6 ${
               coverIsDark
                 ? "border-slate-800 bg-[#0f1117]"
                 : "border-slate-200 bg-white dark:border-white/10"
@@ -86,7 +86,7 @@ export function ProjectArticle({ slug }: { slug: string }) {
               fill
               priority
               sizes="(min-width: 1024px) 56rem, 100vw"
-              className="object-contain p-4 sm:p-6"
+              className="object-contain p-2 sm:p-6"
             />
           </div>
         ) : (

@@ -2447,12 +2447,12 @@ export const projects: Project[] = [
     description: "Redesigned the onboarding flow and fixed the Construction template of a multi-tenant SaaS platform (ERP, POS, ESS) used by 4 client businesses, including SMEs, while leading a 3-person team.",
     tags: ["React", "TypeScript", "Supabase", "Tailwind CSS", "Multi-tenant SaaS"],
     longDescription:
-      "Zyscor is a multi-tenant SaaS platform from PT. Zyscor Teknologi Digital that gives small and medium businesses one place for ERP, point of sale and employee self service. I joined in September 2026 as Full Stack Developer and System Analyst, and also act as project manager for the Construction industry template. My work covers the core onboarding flow, the Construction template across all three modules, and the account security layer.",
+      "Zyscor is a multi-tenant SaaS platform from PT. Zyscor Teknologi Digital that gives small and medium businesses one place for ERP, point of sale and employee self service. I interned there from September to December 2026 as Full Stack Developer and System Analyst, and also acted as project manager for the Construction industry template. My work covered the core onboarding flow, the Construction template across all three modules, and the account security layer.",
     coverImage: "/Image/projects/zyscor-saas/00_cover_laptop.png",
     demoUrl: "https://www.zyscor.com/",
     caseStudy: {
       context:
-        "PT. Zyscor Teknologi Digital · Sep 2026 - Present · Role: Full Stack Developer, System Analyst & Project Manager (Construction template).",
+        "PT. Zyscor Teknologi Digital · Sep 2026 - Dec 2026 · Role: Full Stack Developer, System Analyst & Project Manager (Construction template).",
       problemHeading: "The Problem",
       problem: [
         "New users got stuck before they ever reached the product. The first-run flow did not follow how a business actually sets itself up, so people created incomplete companies, picked the wrong template, or abandoned setup halfway through, and the support load landed on the team.",
@@ -2463,7 +2463,7 @@ export const projects: Project[] = [
         { label: "Client Businesses", value: "4" },
         { label: "Team Led", value: "3" },
         { label: "Modules", value: "ERP · POS · ESS" },
-        { label: "Since", value: "Sep 2026" },
+        { label: "Period", value: "Sep - Dec 2026" },
       ],
       sections: [
         {

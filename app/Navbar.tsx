@@ -96,7 +96,7 @@ export function Navbar({
           aria-label="Rizki Pangestu home"
           className="flex shrink-0 items-center gap-2 pl-1"
         >
-          <span className="hidden whitespace-nowrap text-sm font-bold tracking-wide text-slate-900 sm:block dark:text-white">
+          <span className="whitespace-nowrap text-sm font-bold tracking-wide text-slate-900 dark:text-white">
             Rizki Pangestu
           </span>
         </Link>

@@ -136,7 +136,7 @@ const english: SiteContent = {
       {
         role: "Full Stack Developer & System Analyst Intern",
         company: "PT. Zyscor Teknologi Digital",
-        date: "Sep 2026 - Present",
+        date: "Sep 2026 - Dec 2026",
         description: [
           "Redesigned the multi-tenant onboarding flow of a SaaS ERP/POS/ESS platform and optimized initial data loading, shortening setup time and reducing user complaints across 4 client businesses, including SMEs.",
           "Led a 3-person team as project manager for the Construction industry template, resolving flow and logic issues across ERP, POS, and ESS modules.",
@@ -316,7 +316,7 @@ const indonesian: SiteContent = {
       {
         role: "Full Stack Developer & System Analyst Intern",
         company: "PT. Zyscor Teknologi Digital",
-        date: "Sep 2026 - Sekarang",
+        date: "Sep 2026 - Des 2026",
         description: [
           "Merancang ulang alur onboarding multi-tenant platform SaaS ERP/POS/ESS dan mengoptimalkan pemuatan data awal, mempersingkat waktu setup dan mengurangi keluhan pengguna di 4 bisnis klien, termasuk UMKM.",
           "Memimpin tim 3 orang sebagai project manager template industri Konstruksi, menuntaskan masalah alur dan logika di modul ERP, POS, dan ESS.",

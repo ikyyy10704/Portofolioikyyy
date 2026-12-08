@@ -7,17 +7,17 @@ export const fullstackTranslations: Record<string, ProjectTranslation> = {
     description:
       "Merancang ulang alur onboarding dan memperbaiki template Konstruksi pada platform SaaS multi-tenant (ERP, POS, ESS) yang dipakai 4 bisnis klien termasuk UMKM, sambil memimpin tim 3 orang.",
     longDescription:
-      "Zyscor adalah platform SaaS multi-tenant dari PT. Zyscor Teknologi Digital yang menyatukan ERP, kasir (point of sale), dan employee self service bagi usaha kecil dan menengah. Saya bergabung sejak September 2026 sebagai Full Stack Developer dan System Analyst, sekaligus project manager untuk template industri Konstruksi. Pekerjaan saya mencakup alur onboarding inti, template Konstruksi di ketiga modul, dan lapisan keamanan akun.",
+      "Zyscor adalah platform SaaS multi-tenant dari PT. Zyscor Teknologi Digital yang menyatukan ERP, kasir (point of sale), dan employee self service bagi usaha kecil dan menengah. Saya magang di sana pada September sampai Desember 2026 sebagai Full Stack Developer dan System Analyst, sekaligus project manager untuk template industri Konstruksi. Pekerjaan saya mencakup alur onboarding inti, template Konstruksi di ketiga modul, dan lapisan keamanan akun.",
     caseStudy: {
       context:
-        "PT. Zyscor Teknologi Digital · Sep 2026 - Sekarang · Peran: Full Stack Developer, System Analyst & Project Manager (template Konstruksi).",
+        "PT. Zyscor Teknologi Digital · Sep 2026 - Des 2026 · Peran: Full Stack Developer, System Analyst & Project Manager (template Konstruksi).",
       problemHeading: "Masalah",
       problem: [
         "Pengguna baru tersangkut sebelum sempat memakai produk. Alur awal tidak mengikuti cara bisnis menyiapkan dirinya, sehingga banyak yang membuat perusahaan tidak lengkap, salah memilih template, atau berhenti di tengah setup, dan beban dukungan jatuh ke tim.",
         "Template industri Konstruksi punya masalah alur dan logika yang melintasi batas modul: masalah di ERP muncul lagi di POS atau ESS, sehingga memperbaiki satu layar demi satu layar tidak pernah menuntaskannya.",
         "Seiring bertambahnya bisnis yang bergabung, pemuatan data awal menjadi lambat dan keamanan akun perlu naik kelas dari sekadar kata sandi menjadi sesuatu yang dipercaya pemilik usaha untuk menyimpan data perusahaannya.",
       ],
-      highlightLabels: ["Bisnis Klien", "Tim Dipimpin", "Modul", "Sejak"],
+      highlightLabels: ["Bisnis Klien", "Tim Dipimpin", "Modul", "Periode"],
       sections: {
         onboarding: {
           heading: "Desain Ulang Onboarding",
